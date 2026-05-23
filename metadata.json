@@ -1,0 +1,6 @@
+{
+  "name": "Mumbai Indians Kit Builder",
+  "description": "An interactive 2D Canvas-based Mumbai Indians cricket kit customizer, complete with custom base colors, gold accent design choices, custom names and numbers, and PNG download options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
